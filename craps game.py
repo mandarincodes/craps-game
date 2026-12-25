@@ -35,6 +35,6 @@ class CrapsGame:
                     print("Result: You rolled a 7 before hitting your goal. The casino wins!")
                     break
 
-if name == "main":
+if name == "__main__":
     game = CrapsGame()
     game.play()
